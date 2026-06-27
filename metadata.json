@@ -1,0 +1,8 @@
+{
+  "name": "Dunor Ferragens",
+  "description": "Sistema de Gestão Comercial, Controle de Estoque e Ponto de Venda (POS) para a Ferragem Dunor em Ribáuè, Moçambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
